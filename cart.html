@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Cart — DRFTWRK</title>
+  <meta name="description" content="Review your DRFTWRK cart: quantities, order notes, shipping progress and totals." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:ital,wght@0,500;0,600;0,800;1,800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { ink:'#171717', flame:'#F40E0E', sale:'#E11D48', mist:'#FAFAFA', acid:'#FFE500', moss:'#0E6B5A' },
+      fontFamily: { sans:['Inter','system-ui','sans-serif'], display:['Poppins','system-ui','sans-serif'] }
+    } } };
+  </script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-page="cart" class="bg-white text-ink font-sans antialiased pb-16 lg:pb-0">
+  <div id="chrome-header"></div>
+
+  <main class="mx-auto max-w-[1200px] px-4 pt-8 pb-6">
+    <nav class="text-sm text-ink/50 mb-4" aria-label="Breadcrumb">
+      <a href="index.html" class="hover:text-flame">Home</a> / <span class="text-ink">Cart</span>
+    </nav>
+    <div class="flex flex-wrap items-end justify-between gap-3">
+      <h1 class="font-display font-semibold text-3xl md:text-4xl">Your Cart</h1>
+      <p id="c-count" class="text-ink/55 text-sm">0 items</p>
+    </div>
+
+    <!-- empty state -->
+    <div id="cart-empty-page" class="hidden text-center py-20">
+      <p class="font-display font-semibold text-2xl">Your cart is currently empty.</p>
+      <p class="text-ink/55 mt-3">Fill it with heavyweight essentials — the studio staples are waiting.</p>
+      <a href="shop.html" class="inline-block mt-6 rounded-full bg-ink text-white px-8 py-3.5 text-sm font-semibold hover:bg-black transition">Start shopping</a>
+    </div>
+
+    <div id="checkout-block" class="hidden mt-8 grid lg:grid-cols-[1.6fr_1fr] gap-8 lg:gap-12 items-start">
+      <!-- lines -->
+      <section aria-label="Cart items">
+        <!-- free shipping progress -->
+        <div class="rounded-xl bg-mist px-5 py-4 mb-2">
+          <div class="flex justify-between text-[13px] font-medium mb-2">
+            <span id="c-ship-msg">Add Rs.5,000 more for free shipping</span>
+            <span id="c-ship-pct">0%</span>
+          </div>
+          <div class="h-1.5 rounded-full bg-black/10 overflow-hidden">
+            <div id="c-ship-bar" class="h-full w-0 bg-flame rounded-full transition-all duration-500"></div>
+          </div>
+        </div>
+
+        <div class="border-t border-black/10">
+          <div id="cart-lines" class="divide-y divide-black/[0.07]"></div>
+        </div>
+
+        <!-- order notes -->
+        <div class="mt-6">
+          <label class="field-label" for="notes">Order notes (optional)</label>
+          <textarea id="notes" class="field !min-h-[90px]" placeholder="Delivery instructions, gift message, color preference…"></textarea>
+          <p class="text-xs text-ink/45 mt-1.5">Notes are saved locally and survive page refreshes.</p>
+        </div>
+
+        <a href="shop.html" class="inline-block mt-5 text-sm font-medium underline underline-offset-4 hover:text-flame">← Continue shopping</a>
+      </section>
+
+      <!-- summary -->
+      <aside id="cart-summary" class="summary-card sticky top-24" aria-label="Order summary">
+        <p class="font-display font-semibold text-lg mb-3">Order summary</p>
+        <div class="summary-line"><span>Subtotal</span><span id="c-subtotal">Rs.0.00</span></div>
+        <div class="summary-line"><span>Shipping</span><span id="c-shipping">Rs.0.00</span></div>
+        <div class="summary-line"><span>Discount</span><span class="text-moss">— applied at checkout</span></div>
+        <div class="summary-total"><span>Total</span><span id="c-total">Rs.0.00</span></div>
+        <button id="checkout-btn" class="w-full mt-5 rounded-full bg-ink text-white py-4 text-sm font-semibold hover:bg-black transition">Checkout</button>
+        <p class="text-xs text-ink/50 text-center mt-3">Demo checkout — no payment is taken.</p>
+        <div class="flex justify-center gap-2 mt-4">
+          <span class="pay-pill">Cards</span><span class="pay-pill">Wallets</span><span class="pay-pill">COD</span>
+        </div>
+      </aside>
+    </div>
+
+    <!-- static demo confirmation -->
+    <div id="confirm" class="hidden mt-10 max-w-xl mx-auto">
+      <div class="confirm-card text-center">
+        <div class="mx-auto w-14 h-14 rounded-full bg-moss text-white grid place-items-center">
+          <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 13 4 4 10-10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h2 class="font-display font-semibold text-2xl mt-4">Order confirmed</h2>
+        <p class="text-ink/60 text-sm mt-2">This is a static demo — no order was actually placed.</p>
+        <dl class="mt-6 text-left text-sm divide-y divide-black/[0.07]">
+          <div class="flex justify-between py-2.5"><dt class="text-ink/50">Reference</dt><dd id="co-ref" class="font-medium">—</dd></div>
+          <div class="flex justify-between py-2.5"><dt class="text-ink/50">Items</dt><dd id="co-items" class="font-medium">—</dd></div>
+          <div class="flex justify-between py-2.5"><dt class="text-ink/50">Subtotal</dt><dd id="co-sub" class="font-medium">—</dd></div>
+          <div class="flex justify-between py-2.5"><dt class="text-ink/50">Shipping</dt><dd id="co-ship" class="font-medium">—</dd></div>
+          <div class="flex justify-between py-2.5"><dt class="text-ink/50 font-semibold text-ink">Total</dt><dd id="co-total" class="font-semibold">—</dd></div>
+          <div class="flex justify-between py-2.5 gap-6"><dt class="text-ink/50 shrink-0">Notes</dt><dd id="co-notes" class="text-right">—</dd></div>
+        </dl>
+        <button id="co-again" class="mt-6 w-full rounded-full bg-ink text-white py-3.5 text-sm font-semibold hover:bg-black transition">Back to shop</button>
+      </div>
+    </div>
+  </main>
+
+  <div id="chrome-footer"></div>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shop All — DRFTWRK</title>
+  <meta name="description" content="Browse the full DRFTWRK catalog: heavyweight tees, hoodies, outerwear, bottoms and matching sets." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:ital,wght@0,500;0,600;0,800;1,800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { ink:'#171717', flame:'#F40E0E', sale:'#E11D48', mist:'#FAFAFA', acid:'#FFE500', moss:'#0E6B5A' },
+      fontFamily: { sans:['Inter','system-ui','sans-serif'], display:['Poppins','system-ui','sans-serif'] }
+    } } };
+  </script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-page="shop" class="bg-white text-ink font-sans antialiased pb-16 lg:pb-0">
+  <div id="chrome-header"></div>
+
+  <main class="mx-auto max-w-[1440px] px-4 pt-8 pb-4">
+    <!-- page head -->
+    <nav class="text-sm text-ink/50 mb-4" aria-label="Breadcrumb">
+      <a href="index.html" class="hover:text-flame">Home</a> / <span class="text-ink">Shop</span>
+    </nav>
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <h1 class="font-display font-semibold text-3xl md:text-4xl">Shop All</h1>
+        <p id="shop-count" class="text-ink/55 text-sm mt-1.5">0 products</p>
+      </div>
+      <p class="text-xs text-ink/45 max-w-xs text-right hidden sm:block">
+        Free shipping over Rs.5,000 · 14-day returns on unworn pieces
+      </p>
+    </div>
+
+    <!-- toolbar: search + sort -->
+    <div class="shop-toolbar mt-6">
+      <label class="search-box flex-1 min-w-[220px] max-w-sm">
+        <svg class="w-4 h-4 text-ink/40 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
+        <input id="shop-search" type="search" placeholder="Search tees, hoodies, denim…" aria-label="Search products" />
+      </label>
+      <select id="shop-sort" class="sort-select" aria-label="Sort products">
+        <option value="featured">Sort: Featured</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+        <option value="name">Name: A–Z</option>
+      </select>
+    </div>
+
+    <!-- category tabs -->
+    <div class="flex flex-wrap gap-2 mt-5" role="tablist" aria-label="Categories">
+      <button class="cat-tab is-active" data-cat="all" role="tab" aria-selected="true">All</button>
+      <button class="cat-tab" data-cat="tees" role="tab" aria-selected="false">Tees</button>
+      <button class="cat-tab" data-cat="hoodies" role="tab" aria-selected="false">Hoodies</button>
+      <button class="cat-tab" data-cat="outerwear" role="tab" aria-selected="false">Outerwear</button>
+      <button class="cat-tab" data-cat="bottoms" role="tab" aria-selected="false">Bottoms</button>
+      <button class="cat-tab" data-cat="sets" role="tab" aria-selected="false">Sets</button>
+    </div>
+
+    <!-- fit tabs -->
+    <div class="flex flex-wrap items-center gap-2 mt-3 pb-1" role="tablist" aria-label="Fit">
+      <span class="text-[11px] uppercase tracking-[0.2em] text-ink/40 mr-1">Fit:</span>
+      <button class="fit-tab is-active" data-fit="all" role="tab" aria-selected="true">Any</button>
+      <button class="fit-tab" data-fit="Oversize" role="tab" aria-selected="false">Oversize</button>
+      <button class="fit-tab" data-fit="Relaxed" role="tab" aria-selected="false">Relaxed</button>
+      <button class="fit-tab" data-fit="Straight" role="tab" aria-selected="false">Straight</button>
+    </div>
+
+    <!-- grid -->
+    <div id="shop-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-10 md:gap-x-6 mt-8"></div>
+
+    <!-- help strip -->
+    <section class="mt-16 rounded-t-3xl border border-black/[0.07] border-b-0 bg-mist px-6 md:px-10 py-10 grid sm:grid-cols-3 gap-6 text-center">
+      <div>
+        <p class="font-display font-semibold">Free shipping</p>
+        <p class="text-sm text-ink/55 mt-1">On every order over Rs.5,000.</p>
+      </div>
+      <div>
+        <p class="font-display font-semibold">14-day returns</p>
+        <p class="text-sm text-ink/55 mt-1">Unworn, tags attached, no drama.</p>
+      </div>
+      <div>
+        <p class="font-display font-semibold">Not sure on size?</p>
+        <p class="text-sm text-ink/55 mt-1"><a href="size-guide.html" class="underline underline-offset-2 hover:text-flame">Check the size guide →</a></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="chrome-footer"></div>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

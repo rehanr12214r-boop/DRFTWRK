@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About the Studio — DRFTWRK</title>
+  <meta name="description" content="The DRFTWRK story: an independent streetwear studio cutting heavyweight, unisex garments in limited runs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:ital,wght@0,500;0,600;0,800;1,800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { ink:'#171717', flame:'#F40E0E', sale:'#E11D48', mist:'#FAFAFA', acid:'#FFE500', moss:'#0E6B5A' },
+      fontFamily: { sans:['Inter','system-ui','sans-serif'], display:['Poppins','system-ui','sans-serif'] }
+    } } };
+  </script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-page="about" class="bg-white text-ink font-sans antialiased pb-16 lg:pb-0">
+  <div id="chrome-header"></div>
+
+  <main class="mx-auto max-w-[1100px] px-4 pt-8 pb-6">
+    <nav class="text-sm text-ink/50 mb-4" aria-label="Breadcrumb">
+      <a href="index.html" class="hover:text-flame">Home</a> / <span class="text-ink">About</span>
+    </nav>
+
+    <!-- hero image -->
+    <div class="rounded-xl overflow-hidden aspect-[16/9] md:aspect-[2/1] bg-mist">
+      <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=80"
+           data-fallback="DRFTWRK studio" alt="Inside a small independent clothing studio"
+           class="w-full h-full object-cover" />
+    </div>
+
+    <header class="mt-8 max-w-2xl">
+      <p class="text-xs font-semibold tracking-[0.25em] uppercase text-ink/50">Our story</p>
+      <h1 class="font-display font-semibold text-3xl md:text-4xl mt-3 leading-tight">
+        A small studio cutting tees for late-night skate sessions.
+      </h1>
+    </header>
+
+    <article class="prose-street max-w-2xl mt-6">
+      <p>
+        DRFTWRK started in a two-room studio with one screen-printing table, a stack of blank tees and a simple
+        frustration: streetwear had become either unaffordable or uninspired. We wanted heavyweight blanks, honest
+        prices and graphics that meant something to the people wearing them.
+      </p>
+      <p>
+        Every piece begins as a fabric decision. We buy by the GSM, not the trend — 240–260 GSM jersey for tees,
+        420–460 GSM brushed fleece for hoodies — then cut it unisex and boxy so it drapes the same on everyone.
+        Runs are deliberately small. When a drop sells out, it's gone until the next one.
+      </p>
+
+      <h2>How we make things</h2>
+      <ul>
+        <li>Limited studio runs — no mountains of deadstock sitting in a warehouse.</li>
+        <li>Garment-washed finishes so the piece feels lived-in from day one.</li>
+        <li>Screen-printed and puff-printed in-house with water-based inks.</li>
+        <li>Fit tested on real people of every size before anything goes live.</li>
+      </ul>
+
+      <h2>The GSM &amp; fabric guide</h2>
+      <p>
+        GSM (grams per square metre) is how we talk about weight. Higher isn't automatically better — it's about the
+        right weight for the job:
+      </p>
+      <ul>
+        <li><strong>180–220 GSM</strong> — summer tees, breezy layering, maximum drape.</li>
+        <li><strong>240–260 GSM</strong> — our core tee weight: structured, boxy, opaque.</li>
+        <li><strong>380–460 GSM</strong> — hoodies and crewnecks that hold their shape all winter.</li>
+        <li><strong>Denim (oz)</strong> — measured in ounces per square yard; 13 oz is our rigid everyday weight.</li>
+      </ul>
+
+      <h2>Fit philosophy</h2>
+      <p>
+        Oversize means dropped shoulders and a wider body — size down if you want a regular silhouette. Relaxed runs
+        true to size with room to layer. Straight is exactly what it sounds like. Full measurements live in the
+        <a href="size-guide.html" class="underline underline-offset-2 hover:text-flame">size guide</a>.
+      </p>
+    </article>
+
+    <!-- values strip -->
+    <section class="grid sm:grid-cols-3 gap-4 mt-12">
+      <div class="rounded-xl bg-mist p-6">
+        <p class="font-display font-semibold text-lg">Accessible</p>
+        <p class="text-sm text-ink/60 mt-2 leading-relaxed">Streetwear prices that don't require a second job. No hype tax.</p>
+      </div>
+      <div class="rounded-xl bg-mist p-6">
+        <p class="font-display font-semibold text-lg">Unisex by default</p>
+        <p class="text-sm text-ink/60 mt-2 leading-relaxed">Designed with no gender rules — every piece on every body.</p>
+      </div>
+      <div class="rounded-xl bg-mist p-6">
+        <p class="font-display font-semibold text-lg">Small batch</p>
+        <p class="text-sm text-ink/60 mt-2 leading-relaxed">Limited runs mean less waste and a wardrobe that stays yours.</p>
+      </div>
+    </section>
+
+    <div class="flex flex-wrap gap-3 mt-10">
+      <a href="shop.html" class="rounded-full bg-ink text-white px-7 py-3.5 text-sm font-semibold hover:bg-black transition">Shop the drop</a>
+      <a href="contact.html" class="rounded-full border-2 border-ink px-7 py-3.5 text-sm font-semibold hover:bg-ink hover:text-white transition">Talk to the studio</a>
+    </div>
+  </main>
+
+  <div id="chrome-footer"></div>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

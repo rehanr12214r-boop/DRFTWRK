@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Size Guide — DRFTWRK</title>
+  <meta name="description" content="DRFTWRK size guide: measurements for tees, hoodies, bottoms and sets, plus fit definitions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:ital,wght@0,500;0,600;0,800;1,800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { ink:'#171717', flame:'#F40E0E', sale:'#E11D48', mist:'#FAFAFA', acid:'#FFE500', moss:'#0E6B5A' },
+      fontFamily: { sans:['Inter','system-ui','sans-serif'], display:['Poppins','system-ui','sans-serif'] }
+    } } };
+  </script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-page="size" class="bg-white text-ink font-sans antialiased pb-16 lg:pb-0">
+  <div id="chrome-header"></div>
+
+  <main class="mx-auto max-w-[900px] px-4 pt-8 pb-6">
+    <nav class="text-sm text-ink/50 mb-4" aria-label="Breadcrumb">
+      <a href="index.html" class="hover:text-flame">Home</a> / <span class="text-ink">Size Guide</span>
+    </nav>
+
+    <header>
+      <p class="text-xs font-semibold tracking-[0.25em] uppercase text-ink/50">Support</p>
+      <h1 class="font-display font-semibold text-3xl md:text-4xl mt-3">Size Guide</h1>
+      <p class="text-ink/60 mt-3 max-w-xl leading-relaxed">
+        All measurements are garment measurements in centimetres, taken flat. Measure a piece you already own
+        and compare — that beats guessing every time.
+      </p>
+    </header>
+
+    <!-- unit toggle -->
+    <div class="flex items-center gap-2 mt-6" role="tablist" aria-label="Units">
+      <span class="text-[11px] uppercase tracking-[0.2em] text-ink/40 mr-1">Units:</span>
+      <button class="tab is-active" id="unit-cm" role="tab" aria-selected="true">cm</button>
+      <button class="tab" id="unit-in" role="tab" aria-selected="false">inches</button>
+    </div>
+
+    <!-- tees table -->
+    <section class="mt-8 overflow-x-auto">
+      <h2 class="font-display font-semibold text-xl mb-3">Tees &amp; Tops</h2>
+      <table class="size-table">
+        <thead>
+          <tr><th>Size</th><th>Chest</th><th>Length</th><th>Shoulder</th><th>Sleeve</th></tr>
+        </thead>
+        <tbody data-table>
+          <tr><td>S</td><td data-cm="52" data-in="20.5">52</td><td data-cm="68" data-in="26.8">68</td><td data-cm="50" data-in="19.7">50</td><td data-cm="22" data-in="8.7">22</td></tr>
+          <tr><td>M</td><td data-cm="55" data-in="21.7">55</td><td data-cm="71" data-in="28.0">71</td><td data-cm="53" data-in="20.9">53</td><td data-cm="23" data-in="9.1">23</td></tr>
+          <tr><td>L</td><td data-cm="58" data-in="22.8">58</td><td data-cm="74" data-in="29.1">74</td><td data-cm="56" data-in="22.0">56</td><td data-cm="24" data-in="9.4">24</td></tr>
+          <tr><td>XL</td><td data-cm="61" data-in="24.0">61</td><td data-cm="77" data-in="30.3">77</td><td data-cm="59" data-in="23.2">59</td><td data-cm="25" data-in="9.8">25</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- hoodies table -->
+    <section class="mt-9 overflow-x-auto">
+      <h2 class="font-display font-semibold text-xl mb-3">Hoodies &amp; Crewnecks</h2>
+      <table class="size-table">
+        <thead>
+          <tr><th>Size</th><th>Chest</th><th>Length</th><th>Shoulder</th><th>Sleeve</th></tr>
+        </thead>
+        <tbody data-table>
+          <tr><td>S</td><td data-cm="58" data-in="22.8">58</td><td data-cm="66" data-in="26.0">66</td><td data-cm="54" data-in="21.3">54</td><td data-cm="58" data-in="22.8">58</td></tr>
+          <tr><td>M</td><td data-cm="61" data-in="24.0">61</td><td data-cm="69" data-in="27.2">69</td><td data-cm="57" data-in="22.4">57</td><td data-cm="60" data-in="23.6">60</td></tr>
+          <tr><td>L</td><td data-cm="64" data-in="25.2">64</td><td data-cm="72" data-in="28.3">72</td><td data-cm="60" data-in="23.6">60</td><td data-cm="62" data-in="24.4">62</td></tr>
+          <tr><td>XL</td><td data-cm="67" data-in="26.4">67</td><td data-cm="75" data-in="29.5">75</td><td data-cm="63" data-in="24.8">63</td><td data-cm="64" data-in="25.2">64</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- bottoms table -->
+    <section class="mt-9 overflow-x-auto">
+      <h2 class="font-display font-semibold text-xl mb-3">Bottoms</h2>
+      <table class="size-table">
+        <thead>
+          <tr><th>Size</th><th>Waist</th><th>Hip</th><th>Inseam</th><th>Thigh</th></tr>
+        </thead>
+        <tbody data-table>
+          <tr><td>28</td><td data-cm="72" data-in="28.3">72</td><td data-cm="94" data-in="37.0">94</td><td data-cm="74" data-in="29.1">74</td><td data-cm="31" data-in="12.2">31</td></tr>
+          <tr><td>30</td><td data-cm="77" data-in="30.3">77</td><td data-cm="99" data-in="39.0">99</td><td data-cm="74" data-in="29.1">74</td><td data-cm="32" data-in="12.6">32</td></tr>
+          <tr><td>32</td><td data-cm="82" data-in="32.3">82</td><td data-cm="104" data-in="40.9">104</td><td data-cm="75" data-in="29.5">75</td><td data-cm="33" data-in="13.0">33</td></tr>
+          <tr><td>34</td><td data-cm="87" data-in="34.3">87</td><td data-cm="109" data-in="42.9">109</td><td data-cm="75" data-in="29.5">75</td><td data-cm="34" data-in="13.4">34</td></tr>
+          <tr><td>36</td><td data-cm="92" data-in="36.2">92</td><td data-cm="114" data-in="44.9">114</td><td data-cm="76" data-in="29.9">76</td><td data-cm="35" data-in="13.8">35</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- fit definitions -->
+    <section class="mt-10">
+      <h2 class="font-display font-semibold text-xl mb-4">What our fits mean</h2>
+      <div class="grid sm:grid-cols-3 gap-4">
+        <div class="rounded-xl border border-black/10 p-5">
+          <p class="font-display font-semibold">Oversize</p>
+          <p class="text-sm text-ink/60 mt-2 leading-relaxed">Dropped shoulders, wide body, longer sleeve. Size down for a regular silhouette.</p>
+        </div>
+        <div class="rounded-xl border border-black/10 p-5">
+          <p class="font-display font-semibold">Relaxed</p>
+          <p class="text-sm text-ink/60 mt-2 leading-relaxed">True to size with room to layer a tee underneath. Our most forgiving cut.</p>
+        </div>
+        <div class="rounded-xl border border-black/10 p-5">
+          <p class="font-display font-semibold">Straight</p>
+          <p class="text-sm text-ink/60 mt-2 leading-relaxed">Regular cut through hip and leg. If you're between sizes, take the larger.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="rounded-xl bg-acid border-2 border-ink p-5 mt-9">
+      <p class="font-semibold">Still unsure?</p>
+      <p class="text-sm mt-1">Send your usual size and a piece you love the fit of — we'll tell you exactly which size to take.
+        <a href="contact.html" class="underline underline-offset-2 font-semibold">Ask the studio →</a></p>
+    </div>
+  </main>
+
+  <div id="chrome-footer"></div>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    /* unit toggle for size tables */
+    (function () {
+      const cm = document.getElementById('unit-cm');
+      const inch = document.getElementById('unit-in');
+      function set(unit) {
+        document.querySelectorAll('td[data-cm]').forEach(td => {
+          td.textContent = unit === 'cm' ? td.dataset.cm : td.dataset.in;
+        });
+        cm.classList.toggle('is-active', unit === 'cm');
+        inch.classList.toggle('is-active', unit === 'in');
+        cm.setAttribute('aria-selected', unit === 'cm');
+        inch.setAttribute('aria-selected', unit === 'in');
+      }
+      cm.addEventListener('click', () => set('cm'));
+      inch.addEventListener('click', () => set('in'));
+    })();
+  </script>
+</body>
+</html>

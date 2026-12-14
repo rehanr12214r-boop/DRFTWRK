@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DRFTWRK — Streetwear Studio | Tees, Hoodies, Sets</title>
+  <meta name="description" content="DRFTWRK is an original streetwear studio: heavyweight tees, 460 GSM hoodies and matching sets. Demo storefront built for layout testing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:ital,wght@0,500;0,600;0,800;1,800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { ink:'#171717', flame:'#F40E0E', sale:'#E11D48', mist:'#FAFAFA', acid:'#FFE500', moss:'#0E6B5A' },
+      fontFamily: { sans:['Inter','system-ui','sans-serif'], display:['Poppins','system-ui','sans-serif'] }
+    } } };
+  </script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-page="home" class="bg-white text-ink font-sans antialiased pb-16 lg:pb-0">
+  <div id="chrome-header"></div>
+
+  <main>
+    <!-- ============================= HERO ============================= -->
+    <section class="relative overflow-hidden bg-ink text-white">
+      <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=1800&q=80"
+           data-fallback="DRFTWRK hero" alt="Model wearing a black graphic tee on the street"
+           class="absolute inset-0 w-full h-full object-cover object-center opacity-70" />
+      <div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/70 to-transparent"></div>
+
+      <span class="hidden md:block absolute left-4 bottom-8 rotate-180 [writing-mode:vertical-rl] text-acid text-[11px] font-semibold tracking-[0.3em] uppercase z-10">studio / 26</span>
+
+      <div class="relative mx-auto max-w-[1440px] px-6 md:px-14 py-16 md:py-24 min-h-[62vh] flex flex-col justify-center">
+        <p class="text-acid text-xs font-semibold tracking-[0.25em] uppercase mb-4">Summer drop 2X26</p>
+        <h1 class="font-display font-extrabold italic lowercase leading-[0.85] text-[16vw] md:text-[8vw] tracking-tight drop-shadow-[6px_6px_0_rgba(0,0,0,0.45)]">
+          drft<br/>culture
+        </h1>
+        <p class="mt-6 max-w-md text-white/80 text-[15px] leading-relaxed">
+          Heavyweight cuts, washed finishes and unisex fits — cut in the studio, built for the street.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="shop.html" class="inline-flex items-center gap-2 rounded-full bg-white text-ink px-7 py-4 text-sm font-semibold hover:bg-acid transition">
+            Shop the drop
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="size-guide.html" class="inline-flex items-center rounded-full border-2 border-white/40 px-7 py-4 text-sm font-semibold hover:border-white transition">Size guide</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= CATEGORY STRIP ============================= -->
+    <section class="mx-auto max-w-[1440px] px-4 py-8 md:py-12">
+      <div class="cat-strip">
+        <a href="shop.html?cat=hoodies" class="cat-card">
+          <div class="cat-media bg-[#EDE7DF]">
+            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=75"
+                 data-fallback="Heavy Hoodies" alt="Heavyweight hoodie" loading="lazy" />
+          </div>
+          <div class="flex items-start justify-between gap-3 pt-4">
+            <div>
+              <h3 class="font-display font-semibold text-lg">Heavy Hoodies <sup class="text-[10px] font-sans font-medium align-super">18</sup></h3>
+              <p class="text-[13px] text-ink/55 mt-1">Uni-sex, 460 GSM fleece</p>
+            </div>
+            <span class="cat-arrow"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </a>
+
+        <a href="shop.html?cat=bottoms" class="cat-card">
+          <div class="cat-media bg-[#E7E9E4]">
+            <img src="https://images.unsplash.com/photo-1582552938357-32b906df40cb?auto=format&fit=crop&w=800&q=75"
+                 data-fallback="Bottoms" alt="Wide denim bottoms" loading="lazy" />
+          </div>
+          <div class="flex items-start justify-between gap-3 pt-4">
+            <div>
+              <h3 class="font-display font-semibold text-lg">Bottoms <sup class="text-[10px] font-sans font-medium align-super">24</sup></h3>
+              <p class="text-[13px] text-ink/55 mt-1">Year-round wardrobe essential</p>
+            </div>
+            <span class="cat-arrow"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </a>
+
+        <a href="shop.html?cat=tees" class="cat-card">
+          <div class="cat-media bg-[#EFE9EC]">
+            <img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=800&q=75"
+                 data-fallback="Graphic Tees" alt="Graphic tee on model" loading="lazy" />
+            <span class="absolute top-3 left-3 z-10 rounded-full bg-sale text-white text-[11px] font-semibold px-3 py-1">Most Popular</span>
+          </div>
+          <div class="flex items-start justify-between gap-3 pt-4">
+            <div>
+              <h3 class="font-display font-semibold text-lg">Graphic Tees <sup class="text-[10px] font-sans font-medium align-super">31</sup></h3>
+              <p class="text-[13px] text-ink/55 mt-1">Oversize screen-printed tops</p>
+            </div>
+            <span class="cat-arrow"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============================= EDITORIAL BANNER ============================= -->
+    <section class="relative overflow-hidden">
+      <div class="mx-auto max-w-[1440px] px-4 py-6 md:py-10 grid md:grid-cols-2 items-center gap-8">
+        <div class="rounded-xl overflow-hidden aspect-[4/3] md:aspect-[5/4] bg-mist">
+          <img src="https://images.unsplash.com/photo-1516826957135-700dedea698c?auto=format&fit=crop&w=1200&q=80"
+               data-fallback="Off-season layering" alt="Layered streetwear look against a concrete wall"
+               class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div>
+          <p class="text-xs font-semibold tracking-[0.25em] uppercase text-ink/50">Editorial 01</p>
+          <h2 class="font-display font-semibold text-3xl md:text-4xl mt-3 leading-tight">Layering season,<br/>no rules attached.</h2>
+          <p class="mt-4 text-ink/60 text-[15px] max-w-sm leading-relaxed">Quarter zips over hoodies over boxy tees. The studio styling guide for cold mornings and late trains.</p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="shop.html?cat=outerwear" class="inline-flex items-center gap-2 rounded-full border-2 border-ink px-6 py-3 text-sm font-semibold hover:bg-ink hover:text-white transition">Shop outerwear</a>
+            <a href="about.html" class="inline-flex items-center rounded-full px-6 py-3 text-sm font-semibold underline underline-offset-4 hover:text-flame transition">Our story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= FEATURED COLLECTION + TABS ============================= -->
+    <section id="grid" class="mx-auto max-w-[1440px] px-4 py-12 md:py-16">
+      <div class="flex flex-wrap items-end justify-between gap-6 mb-7">
+        <div>
+          <h2 class="font-display font-semibold text-3xl md:text-4xl">Studio Staples</h2>
+          <p class="text-ink/55 text-sm mt-2">The pieces that never leave rotation.</p>
+        </div>
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Product categories">
+          <button class="tab is-active" data-cat="all" role="tab" aria-selected="true">All</button>
+          <button class="tab" data-cat="tees" role="tab" aria-selected="false">Tees</button>
+          <button class="tab" data-cat="hoodies" role="tab" aria-selected="false">Hoodies</button>
+          <button class="tab" data-cat="outerwear" role="tab" aria-selected="false">Outerwear</button>
+          <button class="tab" data-cat="bottoms" role="tab" aria-selected="false">Bottoms</button>
+          <button class="tab" data-cat="sets" role="tab" aria-selected="false">Sets</button>
+        </div>
+      </div>
+
+      <div id="featured-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-10 md:gap-x-6"></div>
+
+      <div class="text-center mt-12">
+        <a href="shop.html" class="inline-block rounded-full border-2 border-ink px-8 py-3.5 text-sm font-semibold hover:bg-ink hover:text-white transition">View all products</a>
+      </div>
+    </section>
+
+    <!-- ============================= MARQUEE STRIPS ============================= -->
+    <section class="bg-acid border-y-2 border-ink overflow-hidden py-3 select-none">
+      <div class="marquee" data-dir="left">
+        <div class="marquee-track">
+          <span class="marquee-item">WEAR IT LOUD</span><span class="marquee-dot">✦</span>
+          <span class="marquee-item marquee-outline">DRFTWRK STUDIO</span><span class="marquee-dot">✦</span>
+          <span class="marquee-item">BUILT FOR THE STREETS</span><span class="marquee-dot">✦</span>
+          <span class="marquee-item marquee-outline">NO GATEKEEPING</span><span class="marquee-dot">✦</span>
+          <span class="marquee-item">LIMITED RUNS</span><span class="marquee-dot">✦</span>
+        </div>
+      </div>
+    </section>
+    <section class="bg-white border-b-2 border-ink overflow-hidden py-3 select-none">
+      <div class="marquee" data-dir="right">
+        <div class="marquee-track">
+          <span class="marquee-item">FREE SHIPPING OVER RS.5,000</span><span class="marquee-dot">✦</span>
+          <span class="marquee-item marquee-outline">UNISEX FITS</span><span class="marquee-dot">✦</span>
+          <span class="marquee-item">STUDIO CUT, STREET TESTED</span><span class="marquee-dot">✦</span>
+          <span class="marquee-item marquee-outline">CASH ON DELIVERY</span><span class="marquee-dot">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= BRAND QUOTE BLOCK ============================= -->
+    <section class="bg-white">
+      <div class="mx-auto max-w-[1000px] px-4 py-14 text-center rounded-t-3xl border border-black/[0.07] border-b-0">
+        <div id="statement-icon" class="mx-auto w-9 h-9 text-ink"></div>
+        <p id="statement-text" class="mt-5 font-display font-semibold text-lg md:text-xl tracking-wide uppercase">Keeping streetwear accessible to everyone</p>
+        <div id="statement-dots" class="mt-6 flex items-center justify-center gap-2.5"></div>
+        <div class="mt-8 flex flex-wrap justify-center gap-3">
+          <a href="about.html" class="rounded-full border-2 border-ink px-6 py-3 text-sm font-semibold hover:bg-ink hover:text-white transition">Read the brand story</a>
+          <a href="contact.html" class="rounded-full border-2 border-ink px-6 py-3 text-sm font-semibold hover:bg-ink hover:text-white transition">Talk to the studio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="chrome-footer"></div>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

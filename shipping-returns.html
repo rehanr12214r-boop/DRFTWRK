@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shipping &amp; Returns — DRFTWRK</title>
+  <meta name="description" content="DRFTWRK shipping times, rates, free-shipping threshold and 14-day return policy." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:ital,wght@0,500;0,600;0,800;1,800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { ink:'#171717', flame:'#F40E0E', sale:'#E11D48', mist:'#FAFAFA', acid:'#FFE500', moss:'#0E6B5A' },
+      fontFamily: { sans:['Inter','system-ui','sans-serif'], display:['Poppins','system-ui','sans-serif'] }
+    } } };
+  </script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-page="shipping" class="bg-white text-ink font-sans antialiased pb-16 lg:pb-0">
+  <div id="chrome-header"></div>
+
+  <main class="mx-auto max-w-[900px] px-4 pt-8 pb-6">
+    <nav class="text-sm text-ink/50 mb-4" aria-label="Breadcrumb">
+      <a href="index.html" class="hover:text-flame">Home</a> / <span class="text-ink">Shipping &amp; Returns</span>
+    </nav>
+
+    <header>
+      <p class="text-xs font-semibold tracking-[0.25em] uppercase text-ink/50">Support</p>
+      <h1 class="font-display font-semibold text-3xl md:text-4xl mt-3">Shipping &amp; Returns</h1>
+    </header>
+
+    <!-- highlight cards -->
+    <section class="grid sm:grid-cols-3 gap-4 mt-7">
+      <div class="rounded-xl bg-mist p-5 text-center">
+        <p class="font-display font-semibold">Free over Rs.5,000</p>
+        <p class="text-sm text-ink/55 mt-1">Otherwise flat Rs.250</p>
+      </div>
+      <div class="rounded-xl bg-mist p-5 text-center">
+        <p class="font-display font-semibold">1–3 business days</p>
+        <p class="text-sm text-ink/55 mt-1">Dispatch within 24h</p>
+      </div>
+      <div class="rounded-xl bg-mist p-5 text-center">
+        <p class="font-display font-semibold">14-day returns</p>
+        <p class="text-sm text-ink/55 mt-1">Unworn, tags attached</p>
+      </div>
+    </section>
+
+    <article class="prose-street mt-8">
+      <h2>Shipping</h2>
+      <ul>
+        <li>Orders placed before 2:00 PM ship the same day; after that, the next business day.</li>
+        <li>Standard delivery takes 1–3 business days for major cities and 3–5 for remote areas.</li>
+        <li>Orders over Rs.5,000 ship free. Below that, a flat Rs.250 fee applies.</li>
+        <li>You'll get a tracking link by email the moment the parcel leaves the studio.</li>
+        <li>Cash on delivery is available; a small COD handling fee may apply at checkout.</li>
+      </ul>
+
+      <h2>Returns &amp; exchanges</h2>
+      <ul>
+        <li>You have 14 days from delivery to request a return or exchange.</li>
+        <li>Pieces must be unworn, unwashed, with tags still attached.</li>
+        <li>Start a return through the <a href="contact.html" class="underline underline-offset-2">contact form</a> with your order reference.</li>
+        <li>Exchanges for a different size are free once per order.</li>
+        <li>Refunds are issued to the original payment method within 5 business days of us receiving the parcel.</li>
+      </ul>
+
+      <h2>What can't be returned</h2>
+      <ul>
+        <li>Items washed, worn or with removed tags.</li>
+        <li>Final-sale pieces marked "Drop Sale" at checkout.</li>
+        <li>Gift cards and personalised prints.</li>
+      </ul>
+
+      <h2>Damaged or wrong item?</h2>
+      <p>
+        Rare, but it happens. Send a photo and your order reference through the
+        <a href="contact.html" class="underline underline-offset-2">contact form</a> within 48 hours and we'll
+        replace it on us — no return shipping required.
+      </p>
+    </article>
+
+    <div class="flex flex-wrap gap-3 mt-9">
+      <a href="contact.html" class="rounded-full bg-ink text-white px-7 py-3.5 text-sm font-semibold hover:bg-black transition">Start a return</a>
+      <a href="size-guide.html" class="rounded-full border-2 border-ink px-7 py-3.5 text-sm font-semibold hover:bg-ink hover:text-white transition">Check size guide</a>
+    </div>
+  </main>
+
+  <div id="chrome-footer"></div>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
